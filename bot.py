@@ -5,7 +5,7 @@ import requests
 import os
 from dotenv import load_dotenv
 
-DEBUG = False  # Режим отладки
+DEBUG = False   # Режим отладки
 
 # ==================== ЛОГИРОВАНИЕ ====================
 logging.basicConfig(
